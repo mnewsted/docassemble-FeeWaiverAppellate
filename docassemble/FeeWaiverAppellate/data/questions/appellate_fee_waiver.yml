@@ -154,7 +154,7 @@ continue button field: case_county
 question: |
   In which county was the circuit court case filed?
 subquestion: |
-  This is the county is where the trial court issued the order that is being appealed.
+  This is the county where the trial court issued the order that is being appealed.
 fields:
   - County: trial_court_index
     code: |
@@ -183,7 +183,7 @@ question: |
 subquestion: |
   Welcome to Illinois Legal Aid Online's **Fee waiver - Appellate Court** Easy Form.
   
-  This program makes a *Application for Waiver of Appellate Court Fees*, which asks the court to let you participate in an appeal for free or at a reduced cost.
+  This program makes an *Application for Waiver of Appellate Court Fees*, which asks the court to let you participate in an appeal for free or at a reduced cost.
   
   To learn more, read ILAO's article about [**court fees and fee waivers**](https://www.illinoislegalaid.org/node/189246).
 field: sees_nav_bar
@@ -216,7 +216,7 @@ subquestion: |
   * Circuit court case, including case number, county, and judge, and
   * Appellate court case for which you are requesting a fee waiver, including appellate district and who filed the appeal.
 
-  You can find information about court cases on your court papers or documents you received from the court clerks.
+  You can find information about your cases on the court papers or documents you received from the court clerks.
   
   Set aside 10 to 15 minutes to finish this program. You can log in and save your work to continue later. 
  
@@ -237,9 +237,9 @@ question: |
 subquestion: |
   After you download your *Application for Waiver of Appellate Court Fees* (${ form_name }), you must file it with the court. This program **does not file** your ${ form_name } for you.
   
-  **Note:** You can file your ${ form_name } at any time during your appellate court case. It is usually done when a person files their first forms in appellate court. That way they might have all of the court fees in a case waived.
+  **Note:** You can file your ${ form_name } at any time during your appellate court case. Most people file it when they submit their first forms in the appellate court. That way, if it is approved, all of the court fees in the appellate case could be waived or reduced.
   
-  To learn more, read the "How to Request an Appellate Court Fee Waiver" instructions you can download at the end of this program. 
+  To learn more, download and read the "How to Request an Appellate Court Fee Waiver" instructions at the end of this program. 
 ---
 template: get_legal_help
 subject: |
@@ -424,9 +424,9 @@ question: |
   % endif
 subquestion: |
   % if filing_basis == "filing_self": 
-  Because you currently receive public benefits, you should qualify for 100% waiver of fees for your appeal.
+  Because you currently receive public benefits, you should qualify to have all fees waived for your appeal.
   % else:
-  Because ${ users[0].familiar() } currently receives public benefits, they should qualify for a 100% waiver of fees in this appeal.
+  Because ${ users[0].familiar() } currently receives public benefits, they should qualify to have all fees waived for their appeal.
   % endif
 ---
 id: How many dependents do you have
@@ -1448,8 +1448,7 @@ content: |
   assets and expenses. They will also read any additional explanation that you
   decide to provide.
   
-  Some of ${ your_or_their } assets will not be counted. For example: the value of ${ your_or_their } car,
-  up to $3,600, is not counted. A person can have up to $4,000 in other assets,
+  Some of ${ your_or_their } assets will not be counted. For example, up to $3,600 of the value of ${ your_or_their } car is not counted. A person can have up to $4,000 in other assets,
   such as bank accounts, that are not counted. The assets that are not
   counted are set by law: specifically, 
   [**735 ILCS 5/12-901**](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=073500050K12-1001)
@@ -1511,14 +1510,14 @@ question: |
   % endif
 subquestion: |
   % if filing_basis == "filing_self":
-  If you want to explain to a judge why you would be harmed if you do not
+  If you want to tell the judge why you would be harmed if you do not
   get an ${ form_name }, you can explain it here. This is optional.
   
   Complete this sentence:
   
   **It would be a substantial hardship for me or my family if I have to pay the fees, costs, and charges because:**
   % else:
-  If you want to explain to the judge why ${ users[0].familiar() } would be 
+  If you want to tell the judge why ${ users[0].familiar() } would be 
   harmed if they do not get an ${ form_name }, you can explain it here. This is optional.
   
   Complete this sentence:
