@@ -3274,8 +3274,11 @@ review:
       <h4>About you</h4>      
   - Edit: substantial_hardship_explanation
     button: |
-      **Cannot afford to pay court fees because**:
-      ${ substantial_hardship_explanation.replace("\n", " ").replace("\r", " ") }
+      % if filing_basis != "filing_self":
+      **${ users[0].name_full() } cannot afford to pay court fees because:**
+      % else:
+      **Cannot afford to pay court fees because:**
+      % endif      ${ substantial_hardship_explanation.replace("\n", " ").replace("\r", " ") }
   - Edit: users[0].name.first
     button: |
       **Your name:**
@@ -3997,7 +4000,11 @@ review:
       % endif
   - Edit: substantial_hardship_explanation
     button: |
-      **Cannot afford to pay court fees because**:
+      % if filing_basis != "filing_self":
+      **${ users[0].name_full() } cannot afford to pay court fees because:**
+      % else:
+      **Cannot afford to pay court fees because:**
+      % endif
       ${ substantial_hardship_explanation.replace("\n", " ").replace("\r", " ") }
   - Edit: user_has_dependents
     button: |
